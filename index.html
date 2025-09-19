@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Interview Flash Cards</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Coding Interview Flash Cards</h1>
+            <div class="stats">
+                <span id="category-name">Arrays</span>
+                <span id="progress">1 / 19</span>
+            </div>
+        </header>
+
+
+        <div class="flash-card-container">
+            <div class="flash-card" id="flash-card">
+                <div class="flash-card-inner">
+                    <div class="flash-card-front">
+                        <h2 id="question-title">Implement Binary Search on a Sorted Array</h2>
+                        <p class="hint">Click to see solution</p>
+                    </div>
+                    <div class="flash-card-back">
+                        <h3>Core Methodology</h3>
+                        <div id="methodology" class="methodology"></div>
+                        <div class="complexity">
+                            <p id="time-complexity"></p>
+                            <p id="space-complexity"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prev-btn" class="btn">Previous</button>
+            <button id="flip-btn" class="btn btn-primary">Flip Card</button>
+            <button id="next-btn" class="btn">Next</button>
+        </div>
+
+        <div class="navigation-dots" id="navigation-dots"></div>
+    </div>
+
+    <script src="questions-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

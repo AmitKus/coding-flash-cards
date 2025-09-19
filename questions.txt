@@ -1,0 +1,241 @@
+1. Arrays (19 Lessons)
+
+Implement Binary Search on a Sorted Array
+
+Rotate an Array by N Elements
+
+Search in a Rotated Array
+
+Find the Smallest Common Number
+
+Move All Zeros to the Beginning of the Array
+
+Stock Buy Sell to Maximize Profit
+
+Merge an Array With Overlapping Intervals
+
+Find Pair With Given Sum in an Array
+
+Squares of a Sorted Array
+
+Container with Most Water
+
+Sort an Array Using Quicksort Algorithm
+
+Sort Colors
+
+Arrange the Largest Number
+
+Shuffle an Array
+
+First Missing Positive Integer
+
+Minimum Size Subarray Sum
+
+Next Element Greater than Subset
+
+Product of All Array Elements Except Self
+
+2. Linked Lists (16 Lessons)
+
+Reverse a Linked List
+
+Detect a Cycle in a Linked List
+
+Find the Middle Element of a Linked List
+
+Merge Two Sorted Linked Lists
+
+Remove N-th Node from End of List
+
+Flatten a Multilevel Doubly Linked List
+
+Add Two Numbers Represented by Linked Lists
+
+Intersection Point in Y Shaped Linked Lists
+
+Clone a Linked List with Random Pointer
+
+Palindrome Linked List
+
+Rearrange a Linked List
+
+Linked List Cycle Length
+
+Linked List Cycle Start Point
+
+Remove Duplicates from Sorted Linked List
+
+Rearrange a Linked List in Place
+
+Merge K Sorted Linked Lists
+
+3. Math & Stats (11 Lessons)
+
+Find the Prime Factors of a Number
+
+Check if a Number is Prime
+
+Find the Greatest Common Divisor (GCD)
+
+Find the Least Common Multiple (LCM)
+
+Calculate the Power of a Number
+
+Find the Square Root of a Number
+
+Generate Fibonacci Numbers
+
+Calculate the Factorial of a Number
+
+Check if a Number is a Perfect Square
+
+Find the Sum of Digits of a Number
+
+Count the Number of Set Bits in a Number
+
+4. Strings (14 Lessons)
+
+Reverse a String
+
+Check if a String is a Palindrome
+
+Find the First Non-Repeating Character
+
+Implement Regular Expression Matching
+
+Find All Anagrams in a String
+
+Longest Substring Without Repeating Characters
+
+String Compression
+
+Longest Palindromic Substring
+
+Count and Say
+
+Implement strStr()
+
+Multiply Strings
+
+Add Binary
+
+Group Anagrams
+
+Valid Anagram
+
+5. Trees (19 Lessons)
+
+Implement Binary Search Tree
+
+Find the Height of a Binary Tree
+
+Level Order Traversal
+
+Inorder, Preorder, and Postorder Traversals
+
+Check if a Binary Tree is Balanced
+
+Find the Lowest Common Ancestor
+
+Convert Sorted Array to Binary Search Tree
+
+Flatten Binary Tree to Linked List
+
+Binary Tree Zigzag Level Order Traversal
+
+Binary Tree Maximum Path Sum
+
+Serialize and Deserialize Binary Tree
+
+Binary Tree Right Side View
+
+Binary Tree Pruning
+
+Sum of Left Leaves
+
+Diameter of Binary Tree
+
+Invert Binary Tree
+
+Binary Tree Tilt
+
+Path Sum
+
+Sum of Root to Leaf Binary Numbers
+
+6. Stacks and Queues (7 Lessons)
+
+Implement Stack Using Queues
+
+Implement Queue Using Stacks
+
+Evaluate Reverse Polish Notation
+
+Generate Parentheses
+
+Implement Stack with Max API
+
+Sliding Window Maximum
+
+Design Circular Queue
+
+7. Graphs (3 Lessons)
+
+Clone a Graph
+
+Find the Number of Islands
+
+Word Ladder
+
+8. Backtracking (4 Lessons)
+
+Solve N-Queens Problem
+
+Generate Subsets
+
+Word Search
+
+Combination Sum
+
+9. Dynamic Programming (9 Lessons)
+
+Fibonacci Number
+
+Climbing Stairs
+
+Longest Common Subsequence
+
+Coin Change Problem
+
+0/1 Knapsack Problem
+
+Partition Equal Subset Sum
+
+House Robber Problem
+
+Longest Increasing Subsequence
+
+Word Break Problem
+
+10. Miscellaneous (10 Lessons)
+
+Implement LRU Cache
+
+Design Your Own HashMap
+
+Determine Host Byte Order (Endianness)
+
+Closest Meeting Point
+
+Find Perimeter of Island
+
+Sum of Three Values
+
+Make Columns and Rows Zeros
+
+Search in a Matrix
+
+Check Validity of Tic-Tac-Toe Board
+
+Find the Missing Number
